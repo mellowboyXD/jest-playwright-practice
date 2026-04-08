@@ -1,0 +1,41 @@
+.py-md {
+    padding-block: 1em;
+}
+
+
+.px-md {
+    padding-inline: 1em;
+}
+
+.pr-lg {
+    padding-right: 2em;
+}
+
+.flex {
+    display: flex;
+}
+
+.gap-md {
+    gap: 1em;
+}
+
+.w-100 {
+    width: 100%
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.cursor-not-allowed {
+    cursor: not-allowed;
+}
+
+.disable {
+    pointer-events: none !important;
+    opacity: 0.5;
+}
